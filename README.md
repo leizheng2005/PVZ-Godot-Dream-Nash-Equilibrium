@@ -1,6 +1,6 @@
-# 此项目fork自PVZ-Godot-Dream
-
+# 此项目fork自[PVZ-Godot-Dream](https://github.com/hsk-dream/PVZ-Godot-Dream)
 原项目地址：https://github.com/hsk-dream/PVZ-Godot-Dream
+
 本项目为植物大战僵尸-纳什均衡版，即不同于以往修改植物/僵尸，而是修改游戏获胜条件，在每条路线上植物与僵尸均达到纳什均衡一定时间后即可提前获得游戏胜利。除此以外代码均未做修改，可在Gobot 4.8版本运行，系统为macos 27.3.1。
 
 
